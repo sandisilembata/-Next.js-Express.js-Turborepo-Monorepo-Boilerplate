@@ -5,7 +5,7 @@ import { env } from "@/env";
 import { cookie } from "@/lib/cookie-client";
 
 export const api = axios.create({
-  baseURL: env.NEXT_PUBLIC_API_URL,
+  baseURL: env.NEXT_PUBLIC_API_URL ?? "/api",
   timeout: 15_000,
   headers: {
     "Content-Type": "application/json",
