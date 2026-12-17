@@ -1,14 +1,18 @@
 import type { SiteConfig } from "@/types/site-config";
 import { env } from "@/env";
 
+const defaultSiteUrl = process.env.VERCEL_URL
+  ? `https://${process.env.VERCEL_URL}`
+  : "http://localhost:3000";
+
 export const siteConfig: SiteConfig = {
-  name: "Turborepo Next.js & Express.js Boilerplate",
+  name: "Dialpad — AI-Native Customer Contact Center",
   description:
-    "Production-ready Full-Stack Monorepo starter built with Next.js 16, Express.js, TypeScript, Tailwind CSS 4, and Prisma.",
-  url: env.NEXT_PUBLIC_SITE_URL,
+    "Bring every customer conversation into focus with Dialpad's AI-native contact center: real-time insights, connected service, and more human support.",
+  url: env.NEXT_PUBLIC_SITE_URL ?? defaultSiteUrl,
   author: "Shariar Sultan Fahim",
   locale: "en",
-  themeColor: "#000000",
+  themeColor: "#315ce8",
   keywords: [
     "nextjs",
     "expressjs",
